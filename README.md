@@ -1,6 +1,6 @@
 # İsrâ Suresi, 81. Ayet
 
-### **Türkçe harflerle okunuşu:**
+### **Türkçe Harflerle Okunuşu:**
 
 "Ve kul câel hakku ve zehekal bâtıl. İnnel bâtıle kâne zehûkâ."
 
