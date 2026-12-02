@@ -19,6 +19,6 @@
 
 
 **Diğer İngilizce Çevirileri ve Sözcük Bazında Açılımı:** <br>
-https://corpus.quran.com/wordmorphology.jsp?location=(17:81:1)
+[https://corpus.quran.com/wordmorphology.jsp?location=(17:81:1)](https://corpus.quran.com/wordmorphology.jsp?location=(17:81:1))
 
 
